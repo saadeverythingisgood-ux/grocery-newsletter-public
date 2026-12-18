@@ -1,0 +1,15 @@
+{
+  "name": "smart-grocery-newsletter-public",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-18",
+  "ratelimits": [
+    {
+      "name": "NEWSLETTER_RATE_LIMIT",
+      "namespace_id": "32641",
+      "simple": {
+        "limit": 4,
+        "period": 60
+      }
+    }
+  ]
+}
